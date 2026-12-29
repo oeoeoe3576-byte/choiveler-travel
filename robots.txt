@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oeoeoe3576-byte.github.io/choiveler-travel/sitemap.xml
