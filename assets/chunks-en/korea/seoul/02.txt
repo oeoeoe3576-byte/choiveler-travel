@@ -1,0 +1,20 @@
+.cv-post .author-box{display:flex;gap:14px;align-items:flex-start;margin:36px 0 20px;padding:18px;border:1px solid #e4eaf1;border-radius:16px;background:#f6f9fc}
+.cv-post .author-box .avatar{width:48px;height:48px;border-radius:50%;flex:none;background:linear-gradient(135deg,#10233f,#3a5d8c);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem}
+.cv-post .author-box strong{display:block;color:#10233f;font-size:.98rem}
+.cv-post .author-box p{margin:4px 0 8px!important;font-size:.86rem!important;line-height:1.6!important;color:#5d6c7b}
+.cv-post .author-links{display:flex;flex-wrap:wrap;gap:8px}
+.cv-post .author-links a{font-size:.8rem;font-weight:600;color:#1d3557!important;background:#fff;border:1px solid #e4eaf1;padding:4px 10px;border-radius:999px;text-decoration:none!important}
+@media(min-width:640px){.cv-post .pros-cons{grid-template-columns:1fr 1fr}}</style>
+<p class="cv-lead">Seoul packs a royal palace, a street-food night market, two design neighborhoods and two of Asia’s most popular day trips into one city. This is a practical, research-based guide for first-time visitors: what to see, when each sight is open, what tickets cost, and which tours are worth booking — checked against official sites and current booking pages in January 2027.</p>
+<p class="cv-meta">By Choiveler Travel Notes · Updated January 2027 · Research-based guide (not a trip diary) · Hours, fares and tour details are from official sites and booking pages and can change — confirm before you go.</p>
+<div class="disclosure">
+<strong>Affiliate disclosure</strong> · This post contains affiliate links to Klook. If you book through them, we may earn a small commission at no extra cost to you — it never changes what we recommend.
+</div>
+<div class="summary-card">
+<h2>Seoul first-timer essentials</h2>
+<ul>
+<li><strong>Gyeongbokgung:</strong> ₩3,000 adult · free in hanbok · closed Tuesdays · Royal Guard ceremony at 10:00 and 14:00.</li>
+<li><strong>Bukchon Hanok Village:</strong> red zone is open to visitors 10:00–17:00 only — a ₩100,000 fine applies outside those hours.</li>
+<li><strong>Myeongdong street food:</strong> carts set up from around 16:00; peak crowds 19:00–21:00.</li>
+<li><strong>N Seoul Tower:</strong> observatory ₩29,000 · cable car ₩15,000 round trip · summit plaza free.</li>
+<li><strong>Subway:</strong> T-money fare ₩1,550 · single-journey ticket ₩1,650 plus a ₩500 refundable deposit.</li>

@@ -1,0 +1,27 @@
+.cv-post .info-table thead th{background:#f6f9fc;color:#10233f;font-weight:700;white-space:nowrap}
+.cv-post .info-table tbody th{background:#fafcfe;color:#1d3557;font-weight:700;white-space:nowrap}
+.cv-post .tip-box,.cv-post .warn-box,.cv-post .check-box{margin:20px 0 24px;padding:16px 18px;border-radius:16px;font-size:.95rem}
+.cv-post .tip-box{background:#e9f6f1;border:1px solid #cde9de}
+.cv-post .tip-box .box-title{color:#0c6e56}
+.cv-post .warn-box{background:#fff8ec;border:1px solid #f6e2bd}
+.cv-post .warn-box .box-title{color:#9a6510}
+.cv-post .check-box{background:#f6f9fc;border:1px solid #e4eaf1}
+.cv-post .check-box .box-title{color:#10233f}
+.cv-post .box-title{display:block;font-weight:800;font-size:.93rem;margin-bottom:8px}
+.cv-post .tip-box ul,.cv-post .warn-box ul,.cv-post .check-box ul{margin:0;padding-left:1.15em}
+.cv-post .tip-box li,.cv-post .warn-box li,.cv-post .check-box li{margin-bottom:5px}
+.cv-post .pros-cons{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 26px}
+.cv-post .pros-cons>div{padding:16px 18px;border-radius:16px;border:1px solid #e4eaf1;background:#fff}
+.cv-post .pros-cons h3{margin:0 0 8px;font-size:.98rem}
+.cv-post .pros-cons .pros{border-top:3px solid #0f8a6c}
+.cv-post .pros-cons .cons{border-top:3px solid #d9a441}
+.cv-post .pros-cons ul{margin:0;padding-left:1.15em}
+.cv-post .pros-cons li{font-size:.93rem;margin-bottom:6px}
+.cv-post .cta-box{margin:34px 0 8px;padding:22px 20px;border:1px solid #ffd4cc;border-radius:16px;background:linear-gradient(180deg,#fff7f5 0%,#fff 100%)}
+.cv-post .cta-box .cta-label{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.04em;color:#e04e3a;background:#fff;border:1px solid #ffd4cc;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.cv-post .cta-box h2{margin:0 0 8px;padding:0;border:0;font-size:1.12rem}
+.cv-post .cta-box p{margin:0 0 14px;font-size:.92rem;color:#5d6c7b;line-height:1.65}
+.cv-post .cta-list{display:grid;gap:10px;margin:0 0 12px}
+.cv-post .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;background:#ff6a55;color:#fff!important;font-weight:700;font-size:.95rem;text-decoration:none!important;text-align:center}
+.cv-post .btn.secondary{background:#10233f}
+.cv-post .cta-note{font-size:.8rem;color:#5d6c7b;margin:10px 0 0!important}
