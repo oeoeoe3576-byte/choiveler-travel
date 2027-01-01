@@ -1,0 +1,375 @@
+<div class="cv-post">
+<style>.cv-post{max-width:720px;margin:0 auto;color:#1b2733;font-size:16px;line-height:1.75;word-break:normal;overflow-wrap:anywhere}
+.cv-post img{max-width:100%;height:auto;display:block}
+.cv-post a{color:#1d3557;text-decoration:none}
+.cv-post a:not(.btn){color:#e04e3a;text-decoration:underline;text-underline-offset:3px}
+.cv-post p{margin:0 0 18px;font-size:1.02rem;line-height:1.82}
+.cv-post h2{margin:40px 0 16px;padding-left:14px;border-left:4px solid #ff6a55;font-size:1.32rem;line-height:1.4;color:#10233f;letter-spacing:-.02em}
+.cv-post h3{margin:26px 0 10px;font-size:1.08rem;color:#1d3557}
+.cv-post ul,.cv-post ol{margin:0 0 18px;padding-left:1.25em}
+.cv-post li{margin-bottom:8px}
+.cv-post strong{color:#10233f}
+.cv-post figure{margin:22px 0 26px}
+.cv-post figure img{width:100%;border-radius:10px}
+.cv-post figcaption{margin-top:8px;font-size:.82rem;color:#5d6c7b}
+.cv-post .cv-lead{margin:0 0 10px;font-size:1.05rem;color:#1b2733;font-weight:600}
+.cv-post .cv-meta{font-size:.82rem;color:#5d6c7b;margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid #e4eaf1}
+.cv-post .disclosure{margin:18px 0 6px;padding:12px 15px;background:#fbfcfd;border:1px solid #e4eaf1;border-radius:10px;font-size:.84rem;line-height:1.6;color:#5d6c7b}
+.cv-post .disclosure p{margin:0;font-size:.84rem;line-height:1.6}
+.cv-post .disclosure strong{color:#1b2733}
+.cv-post .summary-card{margin:24px 0 8px;padding:20px 20px 16px;background:#eef5fb;border:1px solid #d8e6f4;border-radius:16px}
+.cv-post .summary-card h2{margin:0 0 10px;padding:0;border:0;font-size:1.08rem}
+.cv-post .summary-card ul{margin:0;padding-left:1.15em}
+.cv-post .summary-card li{font-size:.95rem;margin-bottom:6px}
+.cv-post .toc{margin:18px 0 10px;padding:16px 20px;border:1px dashed #cfdae6;border-radius:16px;background:#fff}
+.cv-post .toc .toc-title{font-size:.85rem;font-weight:700;color:#10233f;margin:0 0 8px}
+.cv-post .toc ol{margin:0;padding-left:1.2em}
+.cv-post .toc li{margin-bottom:4px;font-size:.93rem}
+.cv-post .toc a{color:#1b2733}
+.cv-post .table-wrap{margin:18px 0 24px;overflow-x:auto;border:1px solid #e4eaf1;border-radius:10px}
+.cv-post .info-table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:420px}
+.cv-post .info-table caption{caption-side:top;text-align:left;font-size:.82rem;color:#5d6c7b;padding:10px 14px 0}
+.cv-post .info-table th,.cv-post .info-table td{padding:11px 14px;border-bottom:1px solid #e4eaf1;text-align:left;vertical-align:top}
+.cv-post .info-table thead th{background:#f6f9fc;color:#10233f;font-weight:700;white-space:nowrap}
+.cv-post .info-table tbody th{background:#fafcfe;color:#1d3557;font-weight:700;white-space:nowrap}
+.cv-post .tip-box,.cv-post .warn-box,.cv-post .check-box{margin:20px 0 24px;padding:16px 18px;border-radius:16px;font-size:.95rem}
+.cv-post .tip-box{background:#e9f6f1;border:1px solid #cde9de}
+.cv-post .tip-box .box-title{color:#0c6e56}
+.cv-post .warn-box{background:#fff8ec;border:1px solid #f6e2bd}
+.cv-post .warn-box .box-title{color:#9a6510}
+.cv-post .check-box{background:#f6f9fc;border:1px solid #e4eaf1}
+.cv-post .check-box .box-title{color:#10233f}
+.cv-post .box-title{display:block;font-weight:800;font-size:.93rem;margin-bottom:8px}
+.cv-post .tip-box ul,.cv-post .warn-box ul,.cv-post .check-box ul{margin:0;padding-left:1.15em}
+.cv-post .tip-box li,.cv-post .warn-box li,.cv-post .check-box li{margin-bottom:5px}
+.cv-post .pros-cons{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 26px}
+.cv-post .pros-cons>div{padding:16px 18px;border-radius:16px;border:1px solid #e4eaf1;background:#fff}
+.cv-post .pros-cons h3{margin:0 0 8px;font-size:.98rem}
+.cv-post .pros-cons .pros{border-top:3px solid #0f8a6c}
+.cv-post .pros-cons .cons{border-top:3px solid #d9a441}
+.cv-post .pros-cons ul{margin:0;padding-left:1.15em}
+.cv-post .pros-cons li{font-size:.93rem;margin-bottom:6px}
+.cv-post .cta-box{margin:34px 0 8px;padding:22px 20px;border:1px solid #ffd4cc;border-radius:16px;background:linear-gradient(180deg,#fff7f5 0%,#fff 100%)}
+.cv-post .cta-box .cta-label{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.04em;color:#e04e3a;background:#fff;border:1px solid #ffd4cc;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.cv-post .cta-box h2{margin:0 0 8px;padding:0;border:0;font-size:1.12rem}
+.cv-post .cta-box p{margin:0 0 14px;font-size:.92rem;color:#5d6c7b;line-height:1.65}
+.cv-post .cta-list{display:grid;gap:10px;margin:0 0 12px}
+.cv-post .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;background:#ff6a55;color:#fff!important;font-weight:700;font-size:.95rem;text-decoration:none!important;text-align:center}
+.cv-post .btn.secondary{background:#10233f}
+.cv-post .cta-note{font-size:.8rem;color:#5d6c7b;margin:10px 0 0!important}
+.cv-post .author-box{display:flex;gap:14px;align-items:flex-start;margin:36px 0 20px;padding:18px;border:1px solid #e4eaf1;border-radius:16px;background:#f6f9fc}
+.cv-post .author-box .avatar{width:48px;height:48px;border-radius:50%;flex:none;background:linear-gradient(135deg,#10233f,#3a5d8c);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem}
+.cv-post .author-box strong{display:block;color:#10233f;font-size:.98rem}
+.cv-post .author-box p{margin:4px 0 8px!important;font-size:.86rem!important;line-height:1.6!important;color:#5d6c7b}
+.cv-post .author-links{display:flex;flex-wrap:wrap;gap:8px}
+.cv-post .author-links a{font-size:.8rem;font-weight:600;color:#1d3557!important;background:#fff;border:1px solid #e4eaf1;padding:4px 10px;border-radius:999px;text-decoration:none!important}
+@media(min-width:640px){.cv-post .pros-cons{grid-template-columns:1fr 1fr}}</style>
+<p class="cv-lead">Myeongdong is where most first-time visitors to Seoul land — and the hotel you pick here decides whether the airport bus drops you a minute from the door or ten minutes up a hill. This guide compares four real, consistently well-reviewed Myeongdong hotels that sit within a five-minute walk of an Incheon Airport bus stop: the exact stop and subway exit, room size, typical rates, and the trade-offs that guest reviews keep repeating.</p>
+<p class="cv-meta">By Choiveler Travel Notes · Updated January 2027 · Research-based comparison (we have not stayed at these hotels ourselves) · Details from official hotel pages, airport bus and subway data, and verified guest reviews. Rates and schedules change — check before you book.</p>
+<div class="disclosure">
+<strong>Affiliate disclosure</strong> · This post contains affiliate links to Agoda. If you book through them, we may earn a small commission at no extra cost to you — it never changes which hotels we include or what we say about them.
+</div>
+<div class="summary-card">
+<h2>The short version</h2>
+<ul>
+<li><strong>Best for couples:</strong> Solaria Nishitetsu Hotel Seoul Myeongdong — renovated 2025, bathtub and washlet, 3 min from Myeongdong Station Exit 8.</li>
+<li><strong>Best for stepping onto Myeongdong-gil:</strong> Royal Hotel Seoul — the 6015 bus stop is about 1 minute from the door.</li>
+<li><strong>Best for families and groups of 3–4:</strong> Lotte City Hotel Myeongdong — rooms up to 52 m² and a 7-Eleven on site.</li>
+<li><strong>Best value:</strong> Hotel Skypark Central Myeongdong — from around $80, with a bathtub in every room.</li>
+<li><strong>Airport bus:</strong> 6001 and 6015 both cost ₩17,000 and take roughly 70–90 minutes; 6015 has the most Myeongdong-area stops.</li>
+</ul>
+</div>
+<nav aria-label="Table of contents" class="toc">
+<p class="toc-title">In this guide</p>
+<ol>
+<li><a href="#how">How we chose these four hotels</a></li>
+<li><a href="#solaria">Solaria Nishitetsu Hotel Seoul Myeongdong</a></li>
+<li><a href="#royal">Royal Hotel Seoul</a></li>
+<li><a href="#lotte">Lotte City Hotel Myeongdong</a></li>
+<li><a href="#skypark">Hotel Skypark Central Myeongdong</a></li>
+<li><a href="#airport-bus">Airport bus to Myeongdong: 6001 vs 6015</a></li>
+<li><a href="#which">Which hotel fits your trip?</a></li>
+<li><a href="#checklist">Before you book: 6 practical checks</a></li>
+<li><a href="#summary">Quick reference</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ol>
+</nav>
+<figure>
+<img alt="Comparison card: four Myeongdong hotels with airport bus walk times, subway exits, typical nightly rates and best-for notes" height="1350" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/en/korea/myeongdong-1.jpg" width="1080"/>
+<figcaption>Four Myeongdong hotels, side by side — airport bus walk, subway exit and typical nightly rate (checked January 2027).</figcaption>
+</figure>
+<h2 id="how">How we chose these four hotels</h2>
+<p>We ran every Myeongdong hotel through four filters: (1) a real Incheon Airport limousine stop within a five-minute walk on foot, checked against official hotel access pages and airport bus stop data; (2) a walkable subway station on Line 4 or Line 2, plus the Myeongdong shopping street; (3) a guest score of 8.5/10 or better on Agoda, or 4.2/5 or better on TripAdvisor, across thousands of reviews; and (4) published room sizes, so you can compare like with like.</p>
+<p>The result is a mix of four different kinds of stay: a freshly renovated tower above the pedestrian street (<strong>Solaria</strong>), an established address right on Myeongdong-gil (<strong>Royal</strong>), a 435-room family-friendly hotel on the Euljiro side (<strong>Lotte City</strong>), and a value pick with a bathtub in every room (<strong>Skypark Central</strong>).</p>
+<div class="warn-box">
+<span class="box-title">What this guide is — and isn't</span>
+<p>We have not stayed in these hotels. Every detail below is compiled from official hotel pages, current airport bus and subway data, and the themes that repeat across verified guest reviews (checked January 2027). Rates are typical ranges, not live prices, and room layouts vary by category — always read the room details on the booking page.</p>
+</div>
+<h2 id="solaria">1. Solaria Nishitetsu Hotel Seoul Myeongdong — best for couples who want a bathtub</h2>
+<p>The Solaria occupies floors 7–22 of the M PLAZA building on Myeongdong 8-gil, with a 21st-floor lobby looking out over the neighborhood. It is the newest-feeling of the four after a 2025 renovation, and its Japanese-chain bathrooms — bathtub plus washlet, with a separate shower, basin and toilet in standard rooms — are the reason many couples pick it.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>Solaria Nishitetsu Hotel Seoul Myeongdong — key facts (checked January 2027)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead>
+<tbody>
+<tr><th scope="row">Address</th><td>27 Myeongdong 8-gil, Jung-gu, Seoul (floors 7–22 of M PLAZA, 04536)</td></tr>
+<tr><th scope="row">Subway</th><td>Line 4 Myeongdong Station Exit 8 — about 3 min (160 m) on foot; Line 2 Euljiro 1-ga about 470 m</td></tr>
+<tr><th scope="row">Airport bus</th><td>6001 or 6015 to Myeongdong Station (Sejong Hotel) — about 3–4 min on foot</td></tr>
+<tr><th scope="row">Rooms</th><td>312 rooms, 21.8–48.7 m² (Double 24.6 m², Twin 25.2 m², Triple 39.7 m²)</td></tr>
+<tr><th scope="row">In the room</th><td>Bathtub and washlet in every room, Simmons beds, humidifier, 110V + 220V sockets</td></tr>
+<tr><th scope="row">Check-in / out</th><td>15:00 / 12:00</td></tr>
+<tr><th scope="row">Breakfast</th><td>07:00–10:00 (last order 09:30), buffet; ₩28,000 adult, ₩20,000 child 6–12</td></tr>
+<tr><th scope="row">Typical rate</th><td>Roughly $130–$250 a night (higher in October)</td></tr>
+<tr><th scope="row">Guest scores</th><td>Agoda 9.0/10 (18,200+ reviews) · Trip.com 9.2/10 · KAYAK 9.1/10</td></tr>
+</tbody>
+</table>
+</div>
+<div class="pros-cons">
+<div class="pros">
+<h3>What guests praise</h3>
+<ul>
+<li>The address — the hotel sits on the pedestrian shopping street next to an Olive Young flagship, with Myeongdong Station Exit 8 about 3 minutes away.</li>
+<li>Renovated in 2025: rooms have a bathtub and washlet, and standard rooms separate the shower, basin and toilet.</li>
+<li>Japanese-standard service: staff speak Japanese, English, Chinese and Korean, and there is a WOWPASS machine on site.</li>
+<li>A 21st-floor lobby with a view over Myeongdong and a breakfast buffet that guests rate highly.</li>
+</ul>
+</div>
+<div class="cons">
+<h3>What to know before you book</h3>
+<ul>
+<li>Rooms are compact for the price; the entry Single (21.8 m²) has no window, and family rooms can feel tight.</li>
+<li>Stayover rooms are cleaned every two days — ask the front desk if you want extra cleaning; toothbrushes and razors come from a card-only machine.</li>
+<li>Cars cannot enter the street from 10:00 to 23:00; buses and taxis drop off at Myeongdong Station Exit 8, about three blocks away.</li>
+<li>Heating and cooling are centralised — the hotel notice says air conditioning is not available mid-September to March, and some guests report warm rooms.</li>
+<li>Breakfast is usually not included (₩28,000 per adult), and there is no parking.</li>
+</ul>
+</div>
+</div>
+<p><strong>Verdict:</strong> If you want a modern, renovated room in the middle of everything with a proper soak after a day of walking — and will pay a little more for it — Solaria is the pick. <a href="https://3ha.in/r/1230072" rel="sponsored nofollow noopener" target="_blank">Check current rates on Agoda →</a></p>
+<h2 id="royal">2. Royal Hotel Seoul — best for first-timers who want the street at the door</h2>
+<p>Royal Hotel Seoul sits at 61 Myeongdong-gil, the main east–west shopping street. You step out of the lobby and you are already in the crowd — Olive Young, Starbucks, Sushiro and a convenience store are all within seconds. It is the oldest of the four (last major renovation listed as 2016) but also the closest to an airport bus stop: the 6015 stop is about a minute from the door.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>Royal Hotel Seoul — key facts (checked January 2027)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead>
+<tbody>
+<tr><th scope="row">Address</th><td>61 Myeongdong-gil, Jung-gu, Seoul (04538)</td></tr>
+<tr><th scope="row">Subway</th><td>Line 2 Euljiro 1-ga Station Exit 5 — 3 min; Line 4 Myeongdong Station Exit 8 — 5 min</td></tr>
+<tr><th scope="row">Airport bus</th><td>6015 to Euljiro 1-ga · Royal Hotel (stop 02156) — about 1 min on foot</td></tr>
+<tr><th scope="row">Rooms</th><td>310 rooms including 19 suites: Standard 22 m², Deluxe Twin 26 m², Triple Family 35 m², Premier Quad / Suites up to 44 m²</td></tr>
+<tr><th scope="row">Breakfast</th><td>Buffet breakfast available (extra charge)</td></tr>
+<tr><th scope="row">Typical rate</th><td>Roughly $100–$230 a night</td></tr>
+<tr><th scope="row">Guest scores</th><td>Agoda 8.7/10 (11,300+ reviews) · Trip.com 9.0/10 · TripAdvisor 4.2/5 (location 4.8/5)</td></tr>
+</tbody>
+</table>
+</div>
+<div class="pros-cons">
+<div class="pros">
+<h3>What guests praise</h3>
+<ul>
+<li>The location: right on Myeongdong-gil, with the street-food carts and shops on your doorstep.</li>
+<li>The 6015 airport bus stop is about a minute away — the most convenient of the four if you arrive with heavy luggage.</li>
+<li>Two subway lines are close: Euljiro 1-ga (Line 2) in 3 minutes and Myeongdong (Line 4) in 5 minutes.</li>
+<li>Some of the largest rooms in the area: Triple Family and Premier Quad rooms run 35–44 m², which suits families.</li>
+<li>Staff are repeatedly praised for English and Japanese service, and Agoda guests rate cleanliness 8.9/10.</li>
+</ul>
+</div>
+<div class="cons">
+<h3>What to know before you book</h3>
+<ul>
+<li>An older property: several guests describe dated furniture, carpets and bathrooms.</li>
+<li>Standard rooms are 22 m², and in some rooms the shower is over a bathtub with a curtain.</li>
+<li>Street-facing rooms can pick up weekend noise, and a few guests mention fridge noise and temperature control issues.</li>
+<li>Rates climb in peak season and airport bus queues can be long in summer.</li>
+<li>Some reviewers question value for money, citing extra fees and expensive dining.</li>
+</ul>
+</div>
+</div>
+<p><strong>Verdict:</strong> Royal is the best choice if your priority is walking out of the lobby straight into Myeongdong — accept an older room in exchange for the location and the 1-minute airport bus stop. <a href="https://3ha.in/r/1230076" rel="sponsored nofollow noopener" target="_blank">Check current rates on Agoda →</a></p>
+<h2 id="lotte">3. Lotte City Hotel Myeongdong — best for families and groups of 3–4</h2>
+<p>The name says Myeongdong, but Lotte City Hotel stands on Samil-daero on the Euljiro side — about 590 m (8–10 minutes on foot) from the Myeongdong shopping street. What you trade in doorstep location you gain in space, facilities and price: 435 rooms, several room types that sleep three or four, a gym, self-service laundry and a 7-Eleven in the building.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>Lotte City Hotel Myeongdong — key facts (checked January 2027)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead>
+<tbody>
+<tr><th scope="row">Address</th><td>362 Samil-daero, Jung-gu, Seoul (04542) — opened January 2016, 27 floors</td></tr>
+<tr><th scope="row">Subway</th><td>Line 2 Euljiro 1-ga Exit 1 — 5 min; Line 4 Myeongdong Exit 5 — 10 min; Euljiro 3-ga — 280 m</td></tr>
+<tr><th scope="row">Airport bus</th><td>6015 to Euljiro 2-ga (Pine Avenue) — about 3 min on foot (about 1 h 20 min)</td></tr>
+<tr><th scope="row">Rooms</th><td>435 rooms, 22–52 m²: Standard 22 m² (2), Superior 25 m² (2–3), Deluxe Family Twin 34 m² (3), Deluxe Double Double 34 m² (4), Premier Family Triple 52 m² (4)</td></tr>
+<tr><th scope="row">Check-in / out</th><td>15:00 / 11:00</td></tr>
+<tr><th scope="row">Breakfast</th><td>06:30–10:00; ₩30,000 if not included in your rate</td></tr>
+<tr><th scope="row">Facilities</th><td>Gym, self-service laundry, 7-Eleven on site, 24-hour front desk, free luggage storage, parking ₩5,000 per night</td></tr>
+<tr><th scope="row">Typical rate</th><td>Roughly $95–$160 a night</td></tr>
+<tr><th scope="row">Guest scores</th><td>Agoda 8.7/10 (16,600+ reviews) · Trip.com 8.9/10 · KAYAK 8.6/10</td></tr>
+</tbody>
+</table>
+</div>
+<div class="pros-cons">
+<div class="pros">
+<h3>What guests praise</h3>
+<ul>
+<li>The best room choice for families and groups: rooms for 3 and 4 at 34 m², plus a 52 m² family triple — without booking a suite.</li>
+<li>Strong value: usually cheaper than Solaria and Royal for more space.</li>
+<li>7-Eleven on site, gym, self-service laundry, 24-hour front desk and free luggage storage.</li>
+<li>The 6015 stop is about 3 minutes away, and Insadong, Ikseon-dong and Cheonggyecheon are within walking distance.</li>
+<li>Consistently praised for cleanliness (9.1/10 on Agoda).</li>
+</ul>
+</div>
+<div class="cons">
+<h3>What to know before you book</h3>
+<ul>
+<li>“Myeongdong” in the name is a little generous: it is about an 8–10 minute walk to the Myeongdong shopping street.</li>
+<li>Entry-level rooms are 22 m²; guests often note standard rooms are small, with dated carpet or furniture and hard beds in some rooms.</li>
+<li>Some 2026 guests reported construction noise nearby — ask for a high-floor room away from the street.</li>
+<li>Check-out is 11:00 (an hour earlier than the other three), and breakfast costs ₩30,000 if it is not included.</li>
+</ul>
+</div>
+</div>
+<p><strong>Verdict:</strong> If you are travelling as three or four and want space without paying a premium, Lotte City is the most practical of the four. <a href="https://3ha.in/r/1230078" rel="sponsored nofollow noopener" target="_blank">Check current rates on Agoda →</a></p>
+<h2 id="skypark">4. Hotel Skypark Central Myeongdong — best value, with a bathtub in every room</h2>
+<p>Skypark Central sits on Myeongdong 9-gil, a short block off the main street between Euljiro 1-ga and Myeongdong stations. It is the simplest of the four, but at $80–$120 outside peak season it is the one that most often makes sense for travellers who would rather spend the difference on food and tours.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>Hotel Skypark Central Myeongdong — key facts (checked January 2027)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead>
+<tbody>
+<tr><th scope="row">Address</th><td>16 Myeongdong 9-gil, Jung-gu, Seoul (04538)</td></tr>
+<tr><th scope="row">Subway</th><td>Line 2 Euljiro 1-ga Station Exit 5 — about 150 m (2 min); Line 4 Myeongdong Station Exit 8 — about 6 min</td></tr>
+<tr><th scope="row">Airport bus</th><td>6015 to Euljiro 1-ga · Royal Hotel — about 3–5 min on foot</td></tr>
+<tr><th scope="row">Rooms</th><td>21–33 m²: Standard Double 21 m², Standard Twin 25 m², Deluxe Twin 30 m² (3 guests), Triple and Corner Suite 33 m²</td></tr>
+<tr><th scope="row">In the room</th><td>Bathtub, bidet and bathrobe in every room</td></tr>
+<tr><th scope="row">Check-in / out</th><td>15:00 / 12:00</td></tr>
+<tr><th scope="row">Breakfast</th><td>B2 “the Table”, 07:00–10:00 — included in some rates, so check your rate</td></tr>
+<tr><th scope="row">Facilities</th><td>B1 gym, 24-hour coin laundry, 7-Eleven downstairs</td></tr>
+<tr><th scope="row">Typical rate</th><td>Roughly $80–$180 a night</td></tr>
+<tr><th scope="row">Guest scores</th><td>Agoda 8.5/10 (20,100+ reviews) · Trip.com 8.9/10 (2,200+) · TripAdvisor 4.4/5 (1,990+)</td></tr>
+</tbody>
+</table>
+</div>
+<div class="pros-cons">
+<div class="pros">
+<h3>What guests praise</h3>
+<ul>
+<li>The lowest typical rates of the four — often $80–$120 outside peak season.</li>
+<li>Every room has a bathtub, bidet and bathrobe, which is rare at this price in Myeongdong.</li>
+<li>Two subway lines within a short walk and the 6015 bus stop about 3–5 minutes away.</li>
+<li>7-Eleven in the building, coin laundry and a small gym; staff are consistently praised for their English.</li>
+<li>Guests rate cleanliness 8.9/10 and the hotel 4.4/5 on TripAdvisor.</li>
+</ul>
+</div>
+<div class="cons">
+<h3>What to know before you book</h3>
+<ul>
+<li>Rooms vary a lot: Standard rooms are 21 m², and some categories “may not have a window” — check the room details.</li>
+<li>Bathrooms are small with limited storage; some guests report drainage or heating/cooling issues and rooms that stay hot in winter.</li>
+<li>Facilities and breakfast are simpler than at Solaria or Royal, and the gym is small.</li>
+<li>Pillow comfort gets mixed reviews.</li>
+</ul>
+</div>
+</div>
+<p><strong>Verdict:</strong> For a clean, well-located base with a bathtub — and more money left for the rest of your trip — Skypark Central is the best value of the four. <a href="https://3ha.in/r/1230082" rel="sponsored nofollow noopener" target="_blank">Check current rates on Agoda →</a></p>
+<h2 id="airport-bus">Airport bus to Myeongdong: 6001 vs 6015</h2>
+<p>Incheon Airport’s two main limousine routes into Myeongdong both cost <strong>₩17,000 for adults</strong> (₩12,000 for children) and take roughly <strong>70–90 minutes</strong> depending on traffic — hotels quote 1.5–2 hours at busy times. They share the Myeongdong Station area but take different streets, so pick the route whose stop is closest to your hotel.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>Incheon Airport limousine buses to Myeongdong — checked January 2027</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">6001</th><th scope="col">6015</th></tr></thead>
+<tbody>
+<tr><th scope="row">Myeongdong-area stops</th><td>Myeongdong Station Exit 4</td><td>Myeongdong Station (Sejong Hotel) · Euljiro 1-ga (Royal Hotel) · Euljiro 2-ga (Pine Avenue) · Ibis Ambassador · Lotte Hotel</td></tr>
+<tr><th scope="row">Board at T1</th><td>1F, bay 5B-4</td><td>1F, bay 5B-2</td></tr>
+<tr><th scope="row">Board at T2</th><td>B1F, bay 29</td><td>B1F, bay 28</td></tr>
+<tr><th scope="row">First–last from T1</th><td>05:29–23:09</td><td>05:39–23:19</td></tr>
+<tr><th scope="row">Fare</th><td>₩17,000 adult · ₩12,000 child</td><td>₩17,000 adult · ₩12,000 child</td></tr>
+<tr><th scope="row">Best for</th><td>The Myeongdong Station Exit 4 side of the neighborhood</td><td>Royal Hotel, Skypark Central, Lotte City and Solaria (Sejong Hotel stop)</td></tr>
+</tbody>
+</table>
+</div>
+<div class="tip-box">
+<span class="box-title">Getting from the airport to your Myeongdong hotel</span>
+<ul>
+<li><strong>Pay easily:</strong> tag a T-money card on board if seats are free, or buy a ticket at the airport kiosk or staffed counter (card or cash).</li>
+<li><strong>Late landing:</strong> the last 6001/6015 buses leave around 23:09–23:19. After that, the N6701 night bus (₩18,000) serves Euljiro 1-ga; taxis work too.</li>
+<li><strong>Train alternative:</strong> AREX all-stop train to Seoul Station (about 60 min), then Line 4 two stops to Myeongdong (₩1,550 base fare with T-money). The express train takes 43–51 min to Seoul Station.</li>
+<li><strong>Taxi drop-off:</strong> Myeongdong’s main streets are pedestrian-only from 10:00 to 23:00 around Solaria — ask the driver to drop you at Myeongdong Station Exit 8.</li>
+</ul>
+</div>
+<figure>
+<img alt="Infographic: Incheon Airport bus 6001 versus 6015 to Myeongdong — fares, boarding bays, first and last times and key stops" height="1350" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/en/korea/myeongdong-2.jpg" width="1080"/>
+<figcaption>6001 vs 6015 at a glance: same fare, different Myeongdong stops.</figcaption>
+</figure>
+<h2 id="which">Which hotel fits your trip?</h2>
+<p><strong>Couples and design-minded travellers → Solaria Nishitetsu Hotel.</strong> The 2025 renovation, the bathtub-and-washlet bathroom and the 21st-floor lobby make it the nicest room of the four, and you are still 3 minutes from Myeongdong Station Exit 8.</p>
+<p><strong>First-timers who want to step out into the action → Royal Hotel Seoul.</strong> Nothing beats opening the door onto Myeongdong-gil, and the 6015 airport bus stop is about a minute away. Book a Premier or Family room if you want more space than the 22 m² Standard.</p>
+<p><strong>Families and groups of three or four → Lotte City Hotel Myeongdong.</strong> The 34 m² rooms for four and the 52 m² family triple are hard to match in this price range, and the 7-Eleven, laundry and gym make longer stays easier.</p>
+<p><strong>Value seekers → Hotel Skypark Central.</strong> It is the cheapest of the four, has a bathtub in every room and sits 2 minutes from Euljiro 1-ga Station Exit 5. Just check whether your room category has a window.</p>
+<figure>
+<img alt="Infographic: which Myeongdong hotel fits your trip — couples, first-timers, families, value travelers — plus check-in, check-out and breakfast costs" height="1350" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/en/korea/myeongdong-3.jpg" width="1080"/>
+<figcaption>Match the hotel to your trip: who each of the four suits best.</figcaption>
+</figure>
+<h2 id="checklist">Before you book: 6 practical checks</h2>
+<div class="check-box">
+<span class="box-title">Myeongdong hotel checklist</span>
+<ul>
+<li><strong>Room size</strong> — 21–22 m² is normal for a Myeongdong double. Travelling with two large suitcases? Book 25 m² or more, or a family room.</li>
+<li><strong>Window</strong> — some Standard rooms (Solaria Single, some Skypark categories) have no window. Check the room details before you pay.</li>
+<li><strong>Breakfast</strong> — usually not included. Solaria buffet ₩28,000 per adult; Lotte City ₩30,000; some Skypark rates include it.</li>
+<li><strong>Cleaning</strong> — Solaria cleans stayover rooms every two days; the other three clean daily.</li>
+<li><strong>Check-out time</strong> — Lotte City is 11:00; the other three are 12:00. All four check in at 15:00.</li>
+<li><strong>Arrival time</strong> — if you land after 23:00 the 6001/6015 have stopped running; plan for the N6701 night bus (₩18,000) or a taxi.</li>
+</ul>
+</div>
+<h2 id="summary">Quick reference</h2>
+<div class="summary-card">
+<h2>Myeongdong hotels in one glance</h2>
+<ul>
+<li><strong>Solaria Nishitetsu</strong> — 3 min to Myeongdong Exit 8 · 6001/6015 · renovated 2025 · tub + washlet · ~$130+</li>
+<li><strong>Royal Hotel Seoul</strong> — 1 min to the 6015 stop · on Myeongdong-gil · older rooms · family rooms to 44 m² · ~$100+</li>
+<li><strong>Lotte City Myeongdong</strong> — rooms for 3–4 up to 52 m² · 3 min to the 6015 stop · check-out 11:00 · ~$95+</li>
+<li><strong>Hotel Skypark Central</strong> — 2 min to Euljiro 1-ga Exit 5 · bathtub in every room · ~$80+</li>
+<li><strong>Bus 6001 and 6015</strong> — ₩17,000 · about 70–90 min · night bus N6701 ₩18,000</li>
+<li>Check-in 15:00 at all four · rates and guest scores checked January 2027</li>
+</ul>
+</div>
+<h2 id="faq">FAQ</h2>
+<h3>Q. Which Myeongdong hotel is closest to the airport bus stop?</h3>
+<p>Royal Hotel Seoul — the 6015 stop “Euljiro 1-ga · Royal Hotel” is about a 1-minute walk from the door. Solaria, Lotte City and Skypark Central are each about 3–5 minutes from their nearest 6015 stop.</p>
+<h3>Q. Do both the 6001 and 6015 buses go to Myeongdong?</h3>
+<p>Yes. Both cost ₩17,000 for adults and leave from Incheon Airport Terminals 1 and 2. The 6001 stops at Myeongdong Station Exit 4; the 6015 stops at Myeongdong Station (Sejong Hotel), Euljiro 1-ga (Royal Hotel) and Euljiro 2-ga (Pine Avenue).</p>
+<h3>Q. How long does the airport bus take to Myeongdong?</h3>
+<p>Allow 70–90 minutes in normal traffic; hotels quote up to 1.5–2 hours at busy times. The AREX train to Seoul Station plus Line 4 takes about 60–80 minutes and is not affected by traffic.</p>
+<h3>Q. Which Myeongdong hotel is best for families or a group of four?</h3>
+<p>Lotte City Hotel Myeongdong has Deluxe Family Twin (34 m², 3 guests), Deluxe Double Double (34 m², 4 guests) and Premier Family Triple (52 m², 4 guests) rooms. Royal Hotel Seoul also has 35–44 m² family and quad rooms.</p>
+<h3>Q. Is it better to stay in Myeongdong or Euljiro?</h3>
+<p>Myeongdong puts the shopping street, street food and Line 4 at your door. Euljiro is a little quieter and closer to Insadong, Ikseon-dong and Cheonggyecheon — Lotte City sits between the two.</p>
+<h3>Q. Do these hotels include breakfast?</h3>
+<p>Usually not. Solaria’s buffet is ₩28,000 per adult (₩20,000 for children 6–12); Lotte City charges ₩30,000 if breakfast is not in your rate. Some Skypark Central rates include breakfast — read your rate details.</p>
+<h3>Q. Can I walk from Myeongdong Station to all four hotels with luggage?</h3>
+<p>Yes. Solaria is 3 minutes from Exit 8, Royal 5 minutes, Skypark Central about 6 minutes, and the furthest — Lotte City — is about 10 minutes from Myeongdong Station Exit 5.</p>
+<h3>Q. Which of the four is the cheapest?</h3>
+<p>Hotel Skypark Central usually has the lowest rates (from around $80), with Lotte City close behind (from around $95). Solaria and Royal sit higher, especially in October.</p>
+<h2>Check current rates</h2>
+<div class="cta-box">
+<span class="cta-label">BOOKING</span>
+<h2>Compare the four on Agoda</h2>
+<p>Rates change by date, room type and season. These links take you to the hotels’ Agoda pages, where you can check live prices and room details.</p>
+<div class="cta-list">
+<a class="btn" href="https://3ha.in/r/1230072" rel="sponsored nofollow noopener" target="_blank">Solaria Nishitetsu Hotel <span class="arrow">→</span></a>
+<a class="btn secondary" href="https://3ha.in/r/1230076" rel="sponsored nofollow noopener" target="_blank">Royal Hotel Seoul <span class="arrow">→</span></a>
+<a class="btn" href="https://3ha.in/r/1230078" rel="sponsored nofollow noopener" target="_blank">Lotte City Hotel Myeongdong <span class="arrow">→</span></a>
+<a class="btn secondary" href="https://3ha.in/r/1230082" rel="sponsored nofollow noopener" target="_blank">Hotel Skypark Central <span class="arrow">→</span></a>
+</div>
+<p class="cta-note">Affiliate links: if you book through these links, we may earn a small commission at no extra cost to you. Prices and availability can change — check the latest details on the booking page before you pay.</p>
+</div>
+<div class="author-box">
+<div aria-hidden="true" class="avatar">C</div>
+<div>
+<strong>Choiveler Travel Notes</strong>
+<p>Independent guides to South Korea for international travelers — honest hotel comparisons, must-visit places, transit tips and day tours. Researched from official hotel and operator pages, current timetables and real guest reviews; we tell you what we checked and when.</p>
+<div class="author-links">
+<a href="https://choiveler-en.blogspot.com/p/about.html">About</a>
+<a href="https://choiveler-en.blogspot.com/p/privacy-policy.html">Privacy Policy</a>
+</div>
+</div>
+</div>
+</div>
