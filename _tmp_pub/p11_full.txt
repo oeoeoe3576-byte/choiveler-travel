@@ -1,0 +1,232 @@
+<div class="cv-post">
+<style>.cv-post{max-width:720px;margin:0 auto;color:#1b2733;font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+.cv-post img{max-width:100%;height:auto;display:block}
+.cv-post a{color:#1d3557;text-decoration:none}
+.cv-post a:not(.btn){color:#e04e3a;text-decoration:underline;text-underline-offset:3px}
+.cv-post p{margin:0 0 18px;font-size:1.02rem;line-height:1.82}
+.cv-post h2{margin:40px 0 16px;padding-left:14px;border-left:4px solid #ff6a55;font-size:1.32rem;line-height:1.4;color:#10233f;letter-spacing:-.02em}
+.cv-post h3{margin:26px 0 10px;font-size:1.08rem;color:#1d3557}
+.cv-post ul,.cv-post ol{margin:0 0 18px;padding-left:1.25em}
+.cv-post li{margin-bottom:8px}
+.cv-post strong{color:#10233f}
+.cv-post figure{margin:22px 0 26px}
+.cv-post figure img{width:100%;border-radius:10px}
+.cv-post figcaption{margin-top:8px;font-size:.82rem;color:#5d6c7b}
+.cv-post .cv-lead{margin:0 0 10px;font-size:1.05rem;color:#1b2733;font-weight:600}
+.cv-post .cv-meta{font-size:.82rem;color:#5d6c7b;margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid #e4eaf1}
+.cv-post .disclosure{margin:18px 0 6px;padding:12px 15px;background:#fbfcfd;border:1px solid #e4eaf1;border-radius:10px;font-size:.84rem;line-height:1.6;color:#5d6c7b}
+.cv-post .disclosure p{margin:0;font-size:.84rem;line-height:1.6}
+.cv-post .disclosure strong{color:#1b2733}
+.cv-post .summary-card{margin:24px 0 8px;padding:20px 20px 16px;background:#eef5fb;border:1px solid #d8e6f4;border-radius:16px}
+.cv-post .summary-card h2{margin:0 0 10px;padding:0;border:0;font-size:1.08rem}
+.cv-post .summary-card ul{margin:0;padding-left:1.15em}
+.cv-post .summary-card li{font-size:.95rem;margin-bottom:6px}
+.cv-post .toc{margin:18px 0 10px;padding:16px 20px;border:1px dashed #cfdae6;border-radius:16px;background:#fff}
+.cv-post .toc .toc-title{font-size:.85rem;font-weight:700;color:#10233f;margin:0 0 8px}
+.cv-post .toc ol{margin:0;padding-left:1.2em}
+.cv-post .toc li{margin-bottom:4px;font-size:.93rem}
+.cv-post .toc a{color:#1b2733}
+.cv-post .table-wrap{margin:18px 0 24px;overflow-x:auto;border:1px solid #e4eaf1;border-radius:10px}
+.cv-post .info-table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:420px}
+.cv-post .info-table caption{caption-side:top;text-align:left;font-size:.82rem;color:#5d6c7b;padding:10px 14px 0}
+.cv-post .info-table th,.cv-post .info-table td{padding:11px 14px;border-bottom:1px solid #e4eaf1;text-align:left;vertical-align:top}
+.cv-post .info-table thead th{background:#f6f9fc;color:#10233f;font-weight:700;white-space:nowrap}
+.cv-post .info-table tbody th{background:#fafcfe;color:#1d3557;font-weight:700;white-space:nowrap}
+.cv-post .tip-box,.cv-post .warn-box,.cv-post .check-box{margin:20px 0 24px;padding:16px 18px;border-radius:16px;font-size:.95rem}
+.cv-post .tip-box{background:#e9f6f1;border:1px solid #cde9de}
+.cv-post .tip-box .box-title{color:#0c6e56}
+.cv-post .warn-box{background:#fff8ec;border:1px solid #f6e2bd}
+.cv-post .warn-box .box-title{color:#9a6510}
+.cv-post .check-box{background:#f6f9fc;border:1px solid #e4eaf1}
+.cv-post .check-box .box-title{color:#10233f}
+.cv-post .box-title{display:block;font-weight:800;font-size:.93rem;margin-bottom:8px}
+.cv-post .tip-box ul,.cv-post .warn-box ul,.cv-post .check-box ul{margin:0;padding-left:1.15em}
+.cv-post .tip-box li,.cv-post .warn-box li,.cv-post .check-box li{margin-bottom:5px}
+.cv-post .pros-cons{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 26px}
+.cv-post .pros-cons>div{padding:16px 18px;border-radius:16px;border:1px solid #e4eaf1;background:#fff}
+.cv-post .pros-cons h3{margin:0 0 8px;font-size:.98rem}
+.cv-post .pros-cons .pros{border-top:3px solid #0f8a6c}
+.cv-post .pros-cons .cons{border-top:3px solid #d9a441}
+.cv-post .pros-cons ul{margin:0;padding-left:1.15em}
+.cv-post .pros-cons li{font-size:.93rem;margin-bottom:6px}
+.cv-post .cta-box{margin:34px 0 8px;padding:22px 20px;border:1px solid #ffd4cc;border-radius:16px;background:linear-gradient(180deg,#fff7f5 0%,#fff 100%)}
+.cv-post .cta-box .cta-label{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.04em;color:#e04e3a;background:#fff;border:1px solid #ffd4cc;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.cv-post .cta-box h2{margin:0 0 8px;padding:0;border:0;font-size:1.12rem}
+.cv-post .cta-box p{margin:0 0 14px;font-size:.92rem;color:#5d6c7b;line-height:1.65}
+.cv-post .cta-list{display:grid;gap:10px;margin:0 0 12px}
+.cv-post .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;background:#ff6a55;color:#fff!important;font-weight:700;font-size:.95rem;text-decoration:none!important;text-align:center}
+.cv-post .btn.secondary{background:#10233f}
+.cv-post .cta-note{font-size:.8rem;color:#5d6c7b;margin:10px 0 0!important}
+.cv-post .author-box{display:flex;gap:14px;align-items:flex-start;margin:36px 0 20px;padding:18px;border:1px solid #e4eaf1;border-radius:16px;background:#f6f9fc}
+.cv-post .author-box .avatar{width:48px;height:48px;border-radius:50%;flex:none;background:linear-gradient(135deg,#10233f,#3a5d8c);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem}
+.cv-post .author-box strong{display:block;color:#10233f;font-size:.98rem}
+.cv-post .author-box p{margin:4px 0 8px!important;font-size:.86rem!important;line-height:1.6!important;color:#5d6c7b}
+.cv-post .author-links{display:flex;flex-wrap:wrap;gap:8px}
+.cv-post .author-links a{font-size:.8rem;font-weight:600;color:#1d3557!important;background:#fff;border:1px solid #e4eaf1;padding:4px 10px;border-radius:999px;text-decoration:none!important}
+@media(min-width:640px){.cv-post .pros-cons{grid-template-columns:1fr 1fr}}</style>
+<p class="cv-lead">마요르카 여행에서 렌터카는 거의 필수처럼 느껴졌습니다. 해변과 숙소, 소도시를 오가려면 차가 있는 편이 훨씬 편했기 때문입니다. 저는 여러 업체를 비교한 끝에 Record Go(레코드고)로 예약해, 팔마 데 마요르카 공항에서 픽업하고 같은 곳에서 반납했습니다. 예약부터 픽업, 요금, 운전 주의사항, 반납까지 직접 겪은 그대로 정리했습니다.</p>
+<div class="cv-meta">초이블러 · 정리 2027.01.02 · 원본 기록 2026.11.08 · 읽는 시간 8분</div>
+<figure class="post-hero">
+<img alt="마요르카 도로에서 렌터카를 운전하는 모습" height="582" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/recordgo-cover.jpg" width="773"/>
+<figcaption>마요르카 도로에서 렌터카를 몰고 이동하는 중. 운전석 위치가 한국과 같아 운전은 편했습니다.</figcaption>
+</figure>
+<div class="disclosure">
+<strong>제휴 안내</strong> · 이 글에는 렌터카 예약 페이지로 연결되는 제휴(어필리에이트) 링크가 포함되어 있습니다. 링크를 통해 예약하시면 초이블러가 일정액의 수수료를 받을 수 있으며, 이용하시는 분께 추가로 드는 비용은 없습니다.
+</div>
+<div class="summary-card">
+<h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄 정리</strong>: 마요르카 렌터카는 Record Go로 팔마공항에서 바로 픽업·반납했습니다. 가격은 저렴했지만 카운터 대기와 직원 응대는 아쉬웠고, 팔마 시내 골목 때문에 소형차가 유리합니다.</li>
+<li><strong>업체</strong>: Record Go(레코드고) — Record go Mobility, Palma de Mallorca(팔마 데 마요르카 공항)</li>
+<li><strong>차량</strong>: Toyota C-HR Advance B (자동)</li>
+<li><strong>예약</strong>: Record Go 공식 홈페이지에서 직접 예약</li>
+<li><strong>픽업·반납</strong>: 팔마 데 마요르카 공항 안에서 진행. 셔틀 없이 걸어서 이동</li>
+<li><strong>요금(계약서 기준)</strong>: 기본 178.89유로 + 연료 관련 91.71유로, 커버 포함 총액 271.83유로</li>
+<li><strong>예약 팁</strong>: 늦게 예약하면 가격이 거의 두 배까지 오릅니다. 일정이 정해지면 바로 예약하세요.</li>
+<li><strong>차량 팁</strong>: 팔마 시내 골목이 좁고 진입 금지 구역이 있어 소형차가 편합니다.</li>
+<li><strong>반납</strong>: 공항 반납 장소에서 키를 전달하고 간단히 끝났습니다. 절차는 직원과 차량 상태에 따라 달라질 수 있습니다.</li>
+</ul>
+</div>
+<nav aria-label="목차" class="toc">
+<p class="toc-title">이 글의 목차</p>
+<ol>
+<li><a href="#why">마요르카 렌터카, Record Go를 고른 이유</a></li>
+<li><a href="#price">예약 방법과 요금 — 늦게 예약하면 비싸집니다</a></li>
+<li><a href="#pickup">팔마공항 픽업: 카운터 → 키오스크 → 주차장</a></li>
+<li><a href="#car">차량은 Toyota C-HR — 주행은 편했습니다</a></li>
+<li><a href="#driving">팔마 시내 운전 주의사항: 좁은 골목과 진입 금지 구역</a></li>
+<li><a href="#return">반납은 생각보다 간단했습니다</a></li>
+<li><a href="#checklist">마요르카 렌터카 예약 전 체크리스트</a></li>
+<li><a href="#booking">팔마 데 마요르카 공항 렌터카 최저가 비교</a></li>
+<li><a href="#faq">자주 묻는 질문</a></li>
+</ol>
+</nav>
+<h2 id="why">마요르카 렌터카, Record Go를 고른 이유</h2>
+<p>마요르카를 돌면서 해변과 숙소를 오가려면 차가 있는 편이 훨씬 편했습니다. 버스만으로는 시간과 동선이 맞지 않는 곳이 많았기 때문입니다. 그래서 마요르카 렌터카 업체를 여러 곳 비교해 본 뒤 <strong>Record Go(레코드고)</strong>로 예약했습니다.</p>
+<p>고른 이유는 두 가지였습니다. 제가 확인했을 때 렌트카 가격이 가장 저렴했고, 팔마 공항 안에서 바로 픽업할 수 있었기 때문입니다. 공항 밖 업체라면 공항에서 다시 이동해야 하는데, 그 과정이 줄어드는 것만으로도 도착 첫날이 훨씬 수월해집니다.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>Record Go 렌터카 이용 정보</caption>
+<thead><tr><th scope="col">항목</th><th scope="col">내용</th></tr></thead>
+<tbody>
+<tr><th scope="row">업체</th><td>Record Go(레코드고) — Record go Mobility, Palma de Mallorca</td></tr>
+<tr><th scope="row">픽업·반납 장소</th><td>팔마 데 마요르카 공항(PMI) 내</td></tr>
+<tr><th scope="row">차량</th><td>Toyota C-HR Advance B / 자동</td></tr>
+<tr><th scope="row">예약 방법</th><td>Record Go 공식 홈페이지에서 직접 예약</td></tr>
+<tr><th scope="row">주소</th><td>Disseminat Aeropuerto son Sant Joan, Platja de Palma i Pla de Sant Jordi, 07611, Illes Balears</td></tr>
+</tbody>
+</table>
+</div>
+<figure>
+<img alt="팔마공항 렌터카 업체 안내 표지판(RecordGo·AVIS·Hertz 등)" height="1029" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/recordgo-1.jpg" width="773"/>
+<figcaption>팔마공항의 렌터카 업체 안내 표지판. RecordGo를 비롯해 여러 업체가 공항에 모여 있습니다.</figcaption>
+</figure>
+<h2 id="price">예약 방법과 요금 — 늦게 예약하면 비싸집니다</h2>
+<p>마요르카 렌터카 예약은 Record Go 공식 홈페이지에서 직접 했습니다. 여러 업체를 비교한 뒤 결정했는데, 가장 크게 느낀 점은 <strong>예약 시기</strong>였습니다. 제가 마요르카 렌터카를 처음 알아봤을 때보다 실제 예약 시점의 가격이 거의 두 배 가까이 올라 있었습니다. 여행 직전까지 예약을 미룬 게 가장 아쉬운 부분이었습니다.</p>
+<p>항공권과 숙소가 정해졌다면 렌트카도 최대한 빨리 비교해서 예약하는 게 좋습니다. 마요르카 일정이 확정됐다면 예약을 미루지 마세요.</p>
+<div class="table-wrap">
+<table class="info-table">
+<caption>실제 결제 금액 (계약서 기준)</caption>
+<thead><tr><th scope="col">항목</th><th scope="col">금액</th></tr></thead>
+<tbody>
+<tr><th scope="row">렌트카 기본 요금</th><td>178.89유로</td></tr>
+<tr><th scope="row">연료 관련 금액</th><td>91.71유로</td></tr>
+<tr><th scope="row">커버 비용 포함 총액</th><td>271.83유로</td></tr>
+<tr><th scope="row">온라인 선결제</th><td>180.13유로</td></tr>
+<tr><th scope="row">공항 현장 결제</th><td>91.70유로</td></tr>
+</tbody>
+</table>
+</div>
+<p>위 금액은 제 계약서에 적힌 금액입니다. 차종, 기간, 보험(커버) 옵션에 따라 달라지니 예약할 때 결제 내역을 꼼꼼히 확인하시는 게 좋습니다.</p>
+<h2 id="pickup">팔마공항 픽업: 카운터 → 키오스크 → 주차장</h2>
+<p>팔마 공항에 도착한 뒤에는 걸어서 Record Go 업체로 갈 수 있어 셔틀을 따로 타지 않아도 됐습니다. 공항 내부 카운터에서 절차를 진행하면 되는데, 사람이 많아서 줄을 서야 했습니다.</p>
+<figure>
+<img alt="팔마공항 Record Go(레코드고) 카운터 앞 대기 줄" height="582" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/recordgo-2.jpg" width="773"/>
+<figcaption>팔마공항 Record Go 카운터. 시간대에 따라 줄이 길어질 수 있습니다.</figcaption>
+</figure>
+<p>카운터에서 키오스크로 서류를 체크하는 단계도 있었습니다. 그런데 저는 생각보다 어려워서 직원의 도움을 받아야 했습니다. 아쉬웠던 점은 직원 응대가 꽤 불친절했다는 것입니다. 절차 자체는 어렵지 않지만, 처음 방문하는 분이라면 키오스크에서 시간이 걸릴 수 있습니다.</p>
+<figure>
+<img alt="공항 렌터카 키오스크에서 서류를 확인하는 모습" height="435" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/recordgo-3.jpg" width="773"/>
+<figcaption>셀프 키오스크에서 서류를 체크합니다. 모르겠다면 직원에게 도움을 요청하세요.</figcaption>
+</figure>
+<p>키오스크에서 완료 처리가 되면 거기서 바로 차를 받는 게 아니라, 조금 걸어서 주차장으로 가야 합니다. 주차장에도 Record Go 카운터가 있는데, 그곳에서 키를 받은 뒤 주차장에서 렌터카를 찾으면 됩니다. 공항에서 차가 바로 나오는 게 아니라 한 번 더 이동한다는 점만 기억해 두세요.</p>
+<h2 id="car">차량은 Toyota C-HR — 주행은 편했습니다</h2>
+<p>제가 예약한 차량은 <strong>Toyota C-HR Advance B</strong> 자동입니다. 마요르카에서 둘이 타고 다니기에는 충분했고, 주행 자체도 불편하지 않았습니다.</p>
+<p>운전석이 한국과 같은 왼쪽이라 운전하기가 정말 편했습니다. 일본에서는 반대쪽 핸들이라 힘들었기 때문에, 이 차에서는 그런 부담이 없었습니다. 광활한 도로를 달릴 때는 주행감이 정말 좋았습니다.</p>
+<figure>
+<img alt="공항 렌터카 주차장에 줄지어 선 렌터카들" height="582" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/recordgo-4.jpg" width="773"/>
+<figcaption>공항 주차장에 모여 있는 렌터카들. 키를 받은 뒤 주차장에서 내 차를 찾아갑니다.</figcaption>
+</figure>
+<h2 id="driving">팔마 시내 운전 주의사항: 좁은 골목과 진입 금지 구역</h2>
+<p>운전은 분명히 편했지만, 팔마 시내로 들어가면 문제가 생깁니다. 팔마 시내 골목이 생각보다 훨씬 좁습니다. 차를 돌려서 나오려니 차가 커서 아찔한 상황이 연달아 생겨 식은땀을 흘렸습니다.</p>
+<p>게다가 팔마 시내에는 차량 진입이 제한되는 <strong>진입 금지 구역</strong>도 있어 운전이 까다롭습니다. 내비게이션만 따라가다가 그대로 들어가지 않도록 표지판을 확인하는 게 중요합니다.</p>
+<figure>
+<img alt="팔마 시내의 좁은 골목길" height="1029" loading="lazy" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/recordgo-5.jpg" width="773"/>
+<figcaption>팔마 시내 골목. 차 한 대가 겨우 지나갈 정도로 좁은 곳이 많습니다.</figcaption>
+</figure>
+<div class="tip-box">
+<span class="box-title">마요르카 렌터카 차량 크기, 이렇게 고르세요</span>
+<ul>
+<li>팔마 시내 운전이 처음이거나 초보라면 소형 렌트카를 추천합니다.</li>
+<li>짐이 많지 않다면 작은 차가 골목 운전이나 주차에서 훨씬 편합니다.</li>
+<li>저는 캐리어 때문에 경차를 고르지 않았는데, 좀 많이 후회했습니다.</li>
+<li>큰 차가 짐 싣기에는 편하지만, 팔마 골목에서는 작은 차가 확실히 유리합니다.</li>
+</ul>
+</div>
+<h2 id="return">반납은 생각보다 간단했습니다</h2>
+<p>반납 전에는 청소비가 걱정됐습니다. 마요르카 해변을 다니면 모래가 들어가기 마련이고, 저는 선파우더가 바닥에 쏟아지는 일까지 겪었습니다. 임시로 이리저리 청소는 해봤지만 완전히 깨끗해지지는 않아서 걱정이 컸습니다. Record Go 반납 때 청소비를 크게 물린다는 이야기를 듣고, 반납 전에 따로 청소를 해야 하나 고민했기 때문입니다.</p>
+<p>그런데 공항에서 반납했을 때는 예상보다 간단해서 놀랐습니다. 차량 상태를 길게 확인하는 과정 없이 공항 반납 장소에서 키를 전달하고 끝났습니다. 물론 차량 상태나 직원에 따라 반납 절차는 달라질 수 있습니다. 다만 저처럼 청소비 걱정만 하며 겁먹을 필요는 없었습니다.</p>
+<h2 id="checklist">마요르카 렌터카 예약 전 체크리스트</h2>
+<div class="check-box">
+<span class="box-title">마요르카 렌터카, 이것만 기억하세요</span>
+<ul>
+<li><strong>예약 시기</strong>: 마요르카 일정이 확정되면 바로 예약. 늦으면 가격이 거의 두 배까지 오릅니다.</li>
+<li><strong>차량 크기</strong>: 팔마 골목을 생각하면 소형차가 유리합니다.</li>
+<li><strong>공항 내부 렌트</strong>: Record Go는 팔마 공항 안에서 예약 확인과 픽업을 진행해 동선이 단순합니다.</li>
+<li><strong>요금 확인</strong>: 기본 요금·연료 관련 금액·커버 비용을 나눠서 확인하고, 온라인 선결제와 현장 결제 금액을 구분해 두세요.</li>
+<li><strong>진입 금지 구역</strong>: 팔마 시내에서는 표지판을 확인하고 내비게이션만 믿지 마세요.</li>
+<li><strong>반납 시간</strong>: 공항 반납 장소와 시간을 미리 확인하세요.</li>
+</ul>
+</div>
+<p>저처럼 마요르카를 자유롭게 돌아볼 계획이라면 렌터카를 빌리는 게 무조건 편합니다. 다른 업체들도 괜찮겠지만, 가격과 공항 픽업 편의를 생각하면 마요르카에서는 Record Go(레코드고)를 추천합니다.</p>
+<h2 id="booking">팔마 데 마요르카 공항 렌터카 최저가 비교</h2>
+<div class="cta-box">
+<span class="cta-label">제휴 링크</span>
+<h2>팔마 데 마요르카 공항 렌터카 최저가 비교 (카약)</h2>
+<p>Record Go를 포함해 팔마 데 마요르카 공항의 렌터카 요금을 업체별로 비교해 볼 수 있습니다. 여행 날짜를 넣고 최저가를 확인해 보세요. 카약(KAYAK) 렌터카 검색 페이지로 연결됩니다.</p>
+<div class="cta-list">
+<a class="btn" href="https://3ha.in/r/1231486" rel="sponsored nofollow noopener" target="_blank">카약에서 팔마 데 마요르카 공항 렌터카 최저가 비교하기 <span class="arrow">→</span></a>
+</div>
+<p class="cta-note">※ 위 링크는 제휴 링크입니다. 링크를 통해 예약하시면 초이블러가 일정 수수료를 받을 수 있으며, 이용자분께 추가로 드는 비용은 없습니다. 요금과 차량 조건은 예약 시점에 따라 달라질 수 있으니 결제 전 최신 정보를 확인해 주세요.</p>
+</div>
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>Q. Record Go는 공항 안에서 픽업하고 반납할 수 있나요?</h3>
+<p>네. 팔마 데 마요르카 공항 안에서 카운터와 주차장을 이용해 픽업·반납을 진행했습니다. 셔틀을 따로 타지 않고 걸어서 이동할 수 있었습니다.</p>
+<h3>Q. Record Go 직원 응대는 어땠나요?</h3>
+<p>카운터에서 도움을 요청했을 때 응대가 꽤 불친절하게 느껴졌습니다. 다만 절차는 문제없이 끝났습니다.</p>
+<h3>Q. 어떤 차량을 빌렸나요?</h3>
+<p>Toyota C-HR Advance B 자동 차량이었습니다. 둘이 타고 다니기 충분했고 주행도 편했습니다.</p>
+<h3>Q. 마요르카 렌터카는 큰 차와 작은 차 중 뭐가 좋나요?</h3>
+<p>팔마 시내 골목이 좁고 진입 금지 구역도 있어 소형차가 편합니다. 짐이 많지 않다면 작은 차를 추천합니다.</p>
+<h3>Q. 반납할 때 청소비를 내나요?</h3>
+<p>저는 공항 반납 장소에서 키를 전달하고 간단히 반납을 마쳤습니다. 다만 차량 상태와 직원에 따라 절차가 다를 수 있습니다.</p>
+<h3>Q. 렌터카 예약은 언제 하는 게 좋나요?</h3>
+<p>일정이 확정되자마자 하는 게 좋습니다. 저는 늦게 예약해서 처음 알아봤을 때보다 가격이 거의 두 배 가까이 올랐습니다.</p>
+<h3>Q. 마요르카 렌터카 요금은 얼마였나요?</h3>
+<p>계약서 기준 렌트카 기본 요금 178.89유로, 연료 관련 금액 91.71유로, 커버 비용 포함 총액 271.83유로였습니다. 온라인 선결제 180.13유로, 공항 현장 결제 91.70유로로 나뉘어 있었습니다.</p>
+<h3>Q. Record Go 예약은 어디서 하나요?</h3>
+<p>Record Go 공식 홈페이지에서 직접 예약했습니다. 여러 업체를 비교한 뒤 가격과 공항 픽업 편의를 보고 골랐습니다.</p>
+<div class="author-box">
+<div aria-hidden="true" class="avatar">초</div>
+<div>
+<strong>초이블러 (choiveler)</strong>
+<p>바르셀로나·포르투·마요르카와 후쿠오카를 다녀오며 남긴 기록을 정리하고 있습니다. 직접 경험한 숙소, 투어, 준비물만 다룹니다.</p>
+<div class="author-links">
+<a href="https://m.blog.naver.com/choiveler" rel="noopener" target="_blank">네이버 블로그</a>
+<a href="https://www.instagram.com/choiveler_travel/" rel="noopener" target="_blank">인스타그램</a>
+<a href="https://www.youtube.com/@choiveler" rel="noopener" target="_blank">유튜브</a>
+<a href="https://link.inpock.co.kr/choiveler" rel="noopener" target="_blank">링크 모음</a>
+</div>
+</div>
+</div>
+</div>
