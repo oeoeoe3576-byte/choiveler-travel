@@ -1,0 +1,53 @@
+eg,#fff7f5 0%,#fff 100%)}
+.cv-post .cta-box .cta-label{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.04em;color:#e04e3a;background:#fff;border:1px solid #ffd4cc;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.cv-post .cta-box h2{margin:0 0 8px;padding:0;border:0;font-size:1.12rem}
+.cv-post .cta-box p{margin:0 0 14px;font-size:.92rem;color:#5d6c7b;line-height:1.65}
+.cv-post .cta-list{display:grid;gap:10px;margin:0 0 12px}
+.cv-post .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;background:#ff6a55;color:#fff!important;font-weight:700;font-size:.95rem;text-decoration:none!important;text-align:center}
+.cv-post .btn.secondary{background:#10233f}
+.cv-post .cta-note{font-size:.8rem;color:#5d6c7b;margin:10px 0 0!important}
+.cv-post .author-box{display:flex;gap:14px;align-items:flex-start;margin:36px 0 20px;padding:18px;border:1px solid #e4eaf1;border-radius:16px;background:#f6f9fc}
+.cv-post .author-box .avatar{width:48px;height:48px;border-radius:50%;flex:none;background:linear-gradient(135deg,#10233f,#3a5d8c);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem}
+.cv-post .author-box strong{display:block;color:#10233f;font-size:.98rem}
+.cv-post .author-box p{margin:4px 0 8px!important;font-size:.86rem!important;line-height:1.6!important;color:#5d6c7b}
+.cv-post .author-links{display:flex;flex-wrap:wrap;gap:8px}
+.cv-post .author-links a{font-size:.8rem;font-weight:600;color:#1d3557!important;background:#fff;border:1px solid #e4eaf1;padding:4px 10px;border-radius:999px;text-decoration:none!important}
+@media(min-width:640px){.cv-post .pros-cons{grid-template-columns:1fr 1fr}}</style>
+<p class="cv-lead">일본에서 렌터카를 반납하기 전에는 기름을 가득 채워 넣어야 하는 경우가 많습니다. 그런데 막상 주유소에 도착해 보면 화면과 버튼이 전부 일본어라, 처음에는 어디부터 눌러야 할지 막막합니다. 후쿠오카 공항 근처 ENEOS 셀프 주유소에서 직접 기름을 넣어 본 경험을 바탕으로 주유 순서, 노즐 색깔, 화면에 나오는 일본어까지 한 번에 정리했습니다.</p>
+<div class="cv-meta">초이블러 · 정리 2027.01.02 · 원본 기록 2026.11.15 · 읽는 시간 7분</div>
+<figure class="post-hero">
+<img alt="후쿠오카 근교 주차장에 세워 둔 빨간색 렌터카" height="435" src="https://oeoeoe3576-byte.github.io/choiveler-travel/assets/img/fuel-cover.jpg" width="773"/>
+<figcaption>후쿠오카 근교 우키하에서 공항으로 돌아가는 길. 반납 전에 공항 근처 셀프 주유소에 들렀습니다.</figcaption>
+</figure>
+<div class="disclosure">
+<strong>제휴 안내</strong> · 이 글에는 렌터카 예약 페이지로 연결되는 제휴(어필리에이트) 링크가 포함되어 있습니다. 링크를 통해 예약하시면 초이블러가 일정액의 수수료를 받을 수 있으며, 이용하시는 분께 추가로 드는 비용은 없습니다.
+</div>
+<div class="summary-card">
+<h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄 정리</strong>: 일본 렌터카는 반납 전 가득 주유(満タン)가 기본입니다. 화면에서 결제 방법 → 기름 종류 → 양 순서로 누르고, 빨간 노즐(레귤러)을 넣으면 됩니다.</li>
+<li><strong>반납 원칙</strong>: 렌터카는 보통 기름을 가득 채워 반납합니다. 예약 조건에 따라 다르니 계약서를 확인하세요.</li>
+<li><strong>주유 순서</strong>: 시동 끄기 → 결제 방법 → 기름 종류 → 양 → 정전기 제거 패드 → 주유 → 영수증</li>
+<li><strong>노즐 색</strong>: 빨간색 레귤러(일반 휘발유) · 노란색 하이옥(고급 휘발유) · 초록색 경유</li>
+<li><strong>일반 렌트카</strong>: 대부분 빨간색 레귤러입니다. 빌릴 때 업체에 꼭 확인하세요.</li>
+<li><strong>언어</strong>: 화면과 버튼이 전부 일본어입니다. 셀프 주유소에도 직원이 있는 경우가 많으니 모르면 도움을 요청하세요.</li>
+<li><strong>영수증</strong>: 렌터카 반납 시 보여 달라고 하는 경우가 있어 챙겨 두는 게 좋습니다.</li>
+<li><strong>시간 계획</strong>: 주유·반납·셔틀 이동까지 생각해 비행기 출발보다 넉넉하게 일정을 잡으세요.</li>
+</ul>
+</div>
+<nav aria-label="목차" class="toc">
+<p class="toc-title">이 글의 목차</p>
+<ol>
+<li><a href="#return">일본 렌트카 반납 전, 왜 가득 채워야 할까</a></li>
+<li><a href="#station">후쿠오카 공항 근처 셀프 주유소 (ENEOS EneJet)</a></li>
+<li><a href="#steps">일본 셀프 주유 순서 7단계</a></li>
+<li><a href="#nozzle">노즐 색깔로 기름 종류 구분하기</a></li>
+<li><a href="#japanese">주유소에서 쓰는 일본어 7가지</a></li>
+<li><a href="#checklist">반납 전 체크리스트와 시간 계획</a></li>
+<li><a href="#booking">후쿠오카 공항 렌터카 최저가 비교</a></li>
+<li><a href="#faq">자주 묻는 질문</a></li>
+</ol>
+</nav>
+<h2 id="return">일본 렌트카 반납 전, 왜 가득 채워야 할까</h2>
+<p>일본 렌터카는 보통 반납할 때 기름을 가득 채워서 돌려주는 방식(満タン返し)을 씁니다. 빌릴 때 가득 채워진 차를 받고, 반납할 때도 가득 채워 넣으면 추가 연료비가 붙지 않습니다. 반대로 비워서 반납하면 업체가 정한 단가로 연료비를 청구하는 경우가 많아, 주유소 기름값보다 비싸게 느껴질 수 있습니다.</p>
+<p>물론 모든 계약이 같지는 않습니다. 예약할 때 '가득 반납'인지 '선불 연료 포함'인지 조건이 다르니, 렌터카를 빌릴 때 계약서나 예약 확인서에서 연료 조건을
